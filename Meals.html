@@ -1,0 +1,297 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery-3.7.1.js"></script>
+    <title> الوجبات</title>
+
+</head>
+<body>
+<div class="main-container">
+    <header class="modern-header">
+        <div class="logo">
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="AboutUs.html">عن المطعم</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">قائمة الوجبات الشهية</h2>
+        <div class="table-wrapper">
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>رقم الوجبة</th>
+                        <th>اسم الوجبة</th>
+                        <th>السعر (ل.س)</th>
+                        <th>تفاصيل الوجبة</th>
+                        <th>اختيار</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>M001</td>
+                        <td>برجر شهي</td>
+                        <td>12500</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail1"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="برجر شهي - 12500" data-price="12500"></td>
+                    </tr>
+                    <tr id="detail1" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> لحم بقري طازج، خس، طماطم، جبن شيدر، صوص خاص</li>
+                                    <li><h3>التصنيف:</h3> ساندويشات، وجبات سريعة</li>
+                                    <li><h3>الوصف:</h3> برجر لحم طازج مشوي على الفحم مع خبز طري وبطاطا مقلية.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/1.jpg" alt="???? ??????">
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M002</td>
+                        <td>بيتزا مارجريتا</td>
+                        <td>18500</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail2"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="بيتزا مارجريتا - 18500" data-price="18500"></td>
+                    </tr>
+                    <tr id="detail2" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> عجينة طازجة، صلصة طماطم، موزاريلا، ريحان</li>
+                                    <li><h3>التصنيف:</h3> بيتزا، إيطالي</li>
+                                    <li><h3>الوصف:</h3> بيتزا كلاسيكية بصلصة الطماطم والجبن الطازج والريحان.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/2.jpg" alt="بيتزا مارجريتا">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M003</td>
+                        <td>دجاج مشوي</td>
+                        <td>22000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail3"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="دجاج مشوي - 22000" data-price="22000"></td>
+                    </tr>
+                    <tr id="detail3" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> دجاج كامل، بهارات مشكلة، ثوم، ليمون</li>
+                                    <li><h3>التصنيف:</h3> مشاوي، أطباق رئيسية</li>
+                                    <li><h3>الوصف:</h3> دجاج مشوي على الفحم مع أرز بالشعيرية وسلطة.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/3.jpg" alt="دجاج مشوي">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M004</td>
+                        <td>سمك مشوي</td>
+                        <td>27500</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail4"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="سمك مشوي - 27500" data-price="27500"></td>
+                    </tr>
+                    <tr id="detail4" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> سمك فيليه، زيت زيتون، ليمون، أعشاب</li>
+                                    <li><h3>التصنيف:</h3> بحريات، مشاوي</li>
+                                    <li><h3>الوصف:</h3> سمك طازج مشوي مع خضار سوتيه وصلصة الليمون.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/4.jpg" alt="سمك مشوي">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M005</td>
+                        <td>سلطة سيزر</td>
+                        <td>9500</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail5"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="سلطة سيزر - 9500" data-price="9500"></td>
+                    </tr>
+                    <tr id="detail5" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> خس، دجاج مشوي، جبن بارميزان، خبز محمص، صوص سيزر</li>
+                                    <li><h3>التصنيف:</h3> سلطات، مقبلات</li>
+                                    <li><h3>الوصف:</h3> سلطة طازجة بقطع الدجاج والصوص الكريمي.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/5.jpg" alt="سلطة سيزر">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>SF-001</td>
+                        <td>وجبة سمك بوري مشوي لشخصين</td>
+                        <td>110000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail6"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="وجبة سمك بوري مشوي لشخصين - 110000" data-price="110000"></td>
+                    </tr>
+                    <tr id="detail6" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3>
+                                        • سمكات بوري أحمر، مغسول ومنظف. 4<br>
+                                        • بضعة أوراق من الأوريجانو الطازج، مقطعة.<br>
+                                        • ملعقة صغيرة من ملح الطعام. 1<br>
+                                        • ملعقة صغيرة من الفلفل الأسود المطحون. 1<br>
+                                        • الصلصة<br>
+                                        • ملعقة كبيرة من زيت الزيتون. 1<br>
+                                        • فصوص ثوم مقشرة ومقطعة بشكل ناعم. 3<br>
+                                        • حبة فلفل أحمر طازج، منزوعة البذور ومقطعة إلى شرائح رفيعة. 1<br>
+                                        • بضعة أغصان من إكليل الجبل الطازجة.<br>
+                                        • حبات طماطم طرية، مفرومة. 6<br>
+                                        • ليمونة معصورة.
+                                    </li>
+                                    <li><h3>التصنيف:</h3> مأكولات بحرية، المطبخ المصري</li>
+                                    <li><h3>الوصف:</h3> وجبة سمك بوري مشوي لشخصين مع صلصة طازجة.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/6.jpg" alt="وجبة سمك بوري">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M006</td>
+                        <td>كفتة مشوية</td>
+                        <td>18000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail7"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="كفتة مشوية - 18000" data-price="18000"></td>
+                    </tr>
+                    <tr id="detail7" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> لحم مفروم، بصل، بهارات، خبز عربي</li>
+                                    <li><h3>التصنيف:</h3> مشاوي، أطباق رئيسية</li>
+                                    <li><h3>الوصف:</h3> كفتة طازجة مشوية على الفحم مع خبز وسلطة.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/7.jpg" alt="كفتة مشوية">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M007</td>
+                        <td>باستا كربونارا</td>
+                        <td>24000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail8"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="????? ???????? - 24000" data-price="24000"></td>
+                    </tr>
+                    <tr id="detail8" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> معكرونة، بيكون، جبن بارميزان، بيض، كريمة</li>
+                                    <li><h3>التصنيف:</h3> إيطالي، معكرونة</li>
+                                    <li><h3>الوصف:</h3> باستا كلاسيكية مع صوص كريمي وبيكون.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/8.jpg" alt="???? ???????">
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M008</td>
+                        <td>شاورما دجاج</td>
+                        <td>15000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail9"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="?????? ???? - 15000" data-price="15000"></td>
+                    </tr>
+                    <tr id="detail9" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> دجاج، خضار، صوص طحينة، خبز عربي</li>
+                                    <li><h3>التصنيف:</h3> شرق أوسطي، ساندويشات</li>
+                                    <li><h3>الوصف:</h3> شاورما دجاج طازجة مع خضار وصوص.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/9.jpg" alt="???? ????????">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>M009</td>
+                        <td>حلوى كنافة</td>
+                        <td>12000</td>
+                        <td><input type="checkbox" class="detail-check" data-target="detail10"></td>
+                        <td><input type="checkbox" name="mealSelect[]" value="???? ????? - 12000" data-price="12000"></td>
+                    </tr>
+                    <tr id="detail10" class="hidden">
+                        <td colspan="5">
+                            <div class="details-container">
+                                <ul class="details-list">
+                                    <li><h3>المكونات:</h3> خيوط كنافة، جبن، قشطة، فستق</li>
+                                    <li><h3>التصنيف:</h3> حلويات، عربي</li>
+                                    <li><h3>الوصف:</h3> كنافة ساخنة مع قشطة وفستق.</li>
+                                </ul>
+                                <div class="details-images">
+                                    <img class="meal-image" src="images/10.jpg" alt="???? ???????">
+                                </img>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="continue-area">
+            <button id="continueButton" class="button">متابعة الطلب</button>
+        </div>
+
+        <div id="formContainer" style="display: none;">
+            <form id="orderForm">
+                <div class="form-row">
+                    <label for="fullName">الاسم الكامل (بالإنجليزية، أحرف هجائية فقط مع فراغ واحد):</label>
+                    <input type="text" id="fullName" name="fullName" required pattern="^[A-Za-z]+ [A-Za-z]+$">
+                </div>
+                <div class="form-row">
+                    <label for="orderDate">تاريخ الطلب (dd-mm-yyyy):</label>
+                    <input type="date" id="orderDate" name="orderDate" required>
+                </div>
+                <div class="form-row">
+                    <label for="mobile">رقم الموبايل (سوري، MTN أو Syriatel):</label>
+                    <input type="tel" id="mobile" name="mobile" required pattern="^(09[3-6|8-9]\d{7})$">
+                </div>
+                <div class="form-row">
+                    <label for="email">البريد الإلكتروني:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-row">
+                    <label for="bankAccount">رقم الحساب البنكي (اختياري، 6 أرقام تبدأ بـ 0):</label>
+                    <input type="text" id="bankAccount" name="bankAccount" pattern="^0\d{5}$">
+                </div>
+                <button type="submit" class="button" style="margin-top: 0.5rem;">إرسال</button>
+            </form>
+        </div>
+    </main>
+
+</div>
+
+<script src="myFunctions.js"></script>
+</body>
+</html>
